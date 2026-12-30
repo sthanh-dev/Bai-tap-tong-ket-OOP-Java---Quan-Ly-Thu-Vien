@@ -26,7 +26,7 @@ javac src/*.java
 java -cp src Main
 ```
 
-## Đẩy lên GitHub theo yêu cầu MS Teams
+## Đẩy lên GitHub 
 ```bash
 git init
 git add .
@@ -35,4 +35,4 @@ git branch -M main
 git remote add origin <LINK_REPO_GITHUB_CUA_BAN>
 git push -u origin main
 ```
-Sau đó copy link repository GitHub nộp lên MS Teams.
+
